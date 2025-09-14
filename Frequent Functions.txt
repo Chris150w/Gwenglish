@@ -1,0 +1,49 @@
+//__________________________________________________________Start localhost at port 3000
+
+// import http from "http";
+const server = http.createServer((req, res) => {
+  res.statusCode = 200;
+  res.setHeader("Content-Type", "text/plain");
+  res.end("Hello World\n");
+});
+
+const PORT = 3000;
+server.listen(PORT, () => {
+  console.log(`Server running at http://localhost:${PORT}/`);
+});
+
+//__________________________________________________________Open Index.html as server
+npx http-server /path/to/project -o -p 9999
+
+
+//__________________________________________________________Write a file
+import fs from 'fs'
+
+const content = 'Piss';
+
+fs.writeFile('output.txt', content, (err) => {
+  if (err) {console.error(err); return;}
+});
+
+//__________________________________________________________Read a file
+fs.readFileSync('file.txt','utf8')
+
+//__________________________________________________________+= a file
+fs.appendFileSync('file.txt','More Piss')
+
+//__________________________________________________________Timed Loop
+const neoLoop = (limit) =>{
+var n=0
+const clamp = setInterval(()=>{
+if(n == limit)
+	{clearInterval(clamp); console.log('--DONE-→') }
+else
+	{console.log(n) ; n++ }
+},400)
+}
+
+//__________________________________________________________Do another script
+const spawn = require('child_process').spawn;
+
+
+spawn(	'python',["Songload.py", `https://www.youtube.com/watch?v=rQ_-qb-3cQM`, `Mike Song #1`]	);

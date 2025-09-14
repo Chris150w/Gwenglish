@@ -1,0 +1,12 @@
+{
+  "name":"main",
+  "displayName": "Gwenglish",
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "b2088d5e-6f0c-47c0-ae3c-ebaa61c5b266"
+      }
+    },
+    "owner": "toomd"
+  }
+}
